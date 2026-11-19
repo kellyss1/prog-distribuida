@@ -1,0 +1,16 @@
+java -jar build/quarkus-app/quarkus-run.jar
+
+//Sobre escribir la configuracion
+java -Dapp.name=SystemAppAuthors -jar build/quarkus-app/quarkus-run.jar
+export APP_NAME=EnviromentAuthors
+
+java -Dquarkushttp.port=8090 -jar build/quarkus-app/quarkus-run.jar
+
+export QUARKUS_HTTP_PORT=8090
+java -jar app.authors/build/quarkus-app/quarkus-run.jar
+
+books 8090
+authors 8080
+---------------------
+docker compose up -d
+

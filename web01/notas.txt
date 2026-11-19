@@ -1,0 +1,5 @@
+/bin
+
+./catalina.sh start
+
+./asadmin start-server

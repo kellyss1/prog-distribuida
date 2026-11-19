@@ -1,0 +1,24 @@
+CREATE TABLE public.authors (
+    version integer NOT NULL,
+    id bigint NOT NULL,
+    name varchar(255)
+)
+
+CREATE TABLE public.books_authors (
+    authors_id bigint NOT NULL,
+    books_isbn varchar(255) NOT NULL
+)
+
+CREATE TABLE public.books (
+    price numeric(8,2) NOT NULL,
+    version integer NOT NULL,
+    isbn varchar(255) NOT NULL,
+    title varchar(255)
+)
+
+CREATE TABLE public.inventory (
+    sold integer NOT NULL,
+    supplied integer NOT NULL,
+    version integer NOT NULL,
+    book_isbn varchar(255) NOT NULL
+);

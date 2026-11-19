@@ -1,0 +1,3 @@
+./web02 /home/labcom/IdeaProjects/prog-distribuida/web02/build
+
+web02 -> gradle - task - distribution -> installDist

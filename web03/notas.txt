@@ -1,0 +1,6 @@
+cd web03
+docker compose up -d
+
+build/libs
+java -jar web03-all.jar
+
