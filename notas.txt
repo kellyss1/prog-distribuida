@@ -1,6 +1,22 @@
 //Web 01
-
+apache-tomee-10.2.0-webprofile
 
 //Web 02
 https://dlcdn.apache.org/tomcat/tomcat-11/v11.0.27/bin/apache-tomcat-11.0.27.tar.gz
 
+JPA Designer
+
+./gradlew app-authors:quarkusBuild
+
+
+Multinity asincronico
+
+
+//Consul Hashicorp
+https://developer.hashicorp.com/consul/install
+AMD64
+
+cd /home/labcom/Descargas/consul_2.1.0_linux_amd64
+./consul agent -dev
+
+http://localhost:8500/ui/dc1/services
