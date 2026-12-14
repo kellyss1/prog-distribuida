@@ -37,6 +37,8 @@ dependencies {
 
     //Service Discovery
     implementation("io.smallrye.reactive:smallrye-mutiny-vertx-consul-client")
+
+    implementation("io.smallrye.stork:stork-service-discovery-static-list")
 }
 
 tasks.withType<JavaCompile> {

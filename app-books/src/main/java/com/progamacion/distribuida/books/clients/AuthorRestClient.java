@@ -11,6 +11,7 @@ import java.util.List;
 @Produces(MediaType.APPLICATION_JSON)
 @Consumes(MediaType.APPLICATION_JSON)
 //@RegisterRestClient(baseUri = "http://localhost:8070")
+//@RegisterRestClient(baseUri = "stork://authors-api")
 @RegisterRestClient(configKey = "author-client")
 public interface AuthorRestClient {
 

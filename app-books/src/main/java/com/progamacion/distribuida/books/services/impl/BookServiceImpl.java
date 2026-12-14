@@ -55,6 +55,17 @@ public class BookServiceImpl implements BookService {
         return bookRespository.findByIdOptional(isbn).map(this::toDTo).orElse(null);
     }
 
+    @Override
+    public Optional<BookDto> findByIdOptional(String isbn) {
+        return Optional.empty();
+//        List<AuthorDto> authors = authorRestClient.findByBook(isbn);
+//        return bookRepositoryImpl.findByIdOptional(isbn)
+//                .map(this::toDto)
+//                .map(bookDto -> {
+//                    bookDto.setAuthors(authors);
+//                    return bookDto;
+    }
+
     public Optional<BookDto> findIdOptional(String isbn) {
         List<AuthorDto> authors = authorRestClient.findByBook(isbn);
 
@@ -65,7 +76,6 @@ public class BookServiceImpl implements BookService {
                 return it;
                 });
     }
-
 
 
 

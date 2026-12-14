@@ -56,7 +56,6 @@ public class TestConfigRest {
     return "";
     }
 
-
     @GET
     @Path("/test2")
     public String test2() {
@@ -65,20 +64,22 @@ public class TestConfigRest {
                 .setPort(8500);
 
         ConsulClient client = ConsulClient.create(vertx, options);
-
+        // Realizar una llamada a la API de Consul para obtener los nodos del servicio
         var response = client.catalogServiceNodes("app-authors");
 
         response.onComplete(it -> {
             if (it.succeeded()) {
-                System.out.println("found" + it.result().getList().size() + "services");
-
+                System.out.println("Found: " + it.result().getList().size() + " services.");
                 for (Service service : it.result().getList()) {
                     System.out.println("Service Node: " + service.getNode());
-                    System.out.println("Service address: " + service.getAddress());
-                    System.out.println("Service port: " + service.getPort());
+                    System.out.println("Service Address: " + service.getAddress());
+                    System.out.println("Service Port: " + service.getPort());
+                    System.out.println("---------------------------------------------");
                 }
+            } else {
+                System.err.println("Failed to retrieve service nodes: " + it.cause().getMessage());
             }
         });
-        return "";
+        return "Hello World 2!";
     }
 }

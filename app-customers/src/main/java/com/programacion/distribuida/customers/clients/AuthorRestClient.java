@@ -1,10 +1,8 @@
-package com.progamacion.distribuida.books.clients;
+package com.programacion.distribuida.customers.clients;
 
-import com.progamacion.distribuida.books.dtos.AuthorDto;
+import com.programacion.distribuida.customers.dtos.AuthorDto;
 import jakarta.ws.rs.*;
 import jakarta.ws.rs.core.MediaType;
-import jakarta.ws.rs.core.Response;
-
 import org.eclipse.microprofile.rest.client.inject.RegisterRestClient;
 
 import java.util.List;
@@ -13,17 +11,16 @@ import java.util.List;
 @Produces(MediaType.APPLICATION_JSON)
 @Consumes(MediaType.APPLICATION_JSON)
 @RegisterRestClient(configKey = "author-client")
-public interface AurhorRestClient {
+public interface AuthorRestClient {
 
-/*    @GET
-     List<AuthorDto> getAll();
+    @GET
+    List<AuthorDto> getAll();
 
     @GET
     @Path("/{id}")
-     Response getById(@PathParam("id") Integer id);*/
+    AuthorDto getById(@PathParam("id") Integer id);
 
     @GET
     @Path("/find/{isbn}")
-     List<AuthorDto> findByBook(@PathParam("isbn") String isbn);
-
+    List<AuthorDto> findByBook(@PathParam("isbn") String isbn);
 }
