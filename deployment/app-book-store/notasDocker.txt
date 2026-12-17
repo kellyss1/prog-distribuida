@@ -14,3 +14,15 @@ authors 8080
 ---------------------
 docker compose up -d
 
+---------------------
+docker build -f src/main/docker/Dockerfile.jvm -t app-authors .
+docker image ls
+
+
+docker build -f src/main/docker/Dockerfile.jvm -t app-books .
+
+#Ejecutar Imagen
+docker run --rm --name app-authors1 app-authors
+docker run --rm --name app-books1 app-books
+
+D0ck3r$$KD003
