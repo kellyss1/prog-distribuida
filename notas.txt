@@ -16,7 +16,18 @@ Multinity asincronico
 https://developer.hashicorp.com/consul/install
 AMD64
 
-cd /home/labcom/Descargas/consul_2.1.0_linux_amd64
+cd /home/labcom/distribuida20262027/consul_2.1.0_linux_amd64/
 ./consul agent -dev
 
 http://localhost:8500/ui/dc1/services
+
+---------------------
+estamos ruteando por host (Capa 7)
+como es a nivel de host los puertos DnS son
+app-authors -> 127.0.0.1
+app-books -> 127.0.0.1
+
+para acceder a autores y books
+http://app-authors:8080/authors
+https://app-books:8080/books
+
